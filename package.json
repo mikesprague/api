@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@nubjs/nub": "0.11.3",
-    "@nubjs/types": "0.11.2",
+    "@nubjs/types": "0.11.3",
     "@types/node": "26.6.11",
     "cz-git": "1.14.1",
     "oxfmt": "0.80.0",
