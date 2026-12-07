@@ -55,7 +55,7 @@ const router = createCheerioRouter();
 
 // handler for the main page that lists the national days
 log.info('[national-day] Instantiate router for main page');
-router.addHandler('LIST', async ({ $, request, enqueueLinks }) => {
+router.addHandler('LIST', async ({ $, request, addRequests }) => {
   log.info(`[national-day] Processing ${request.url}...`);
 
   const daysContainer = $(config.selectors.daysContainer);
@@ -118,9 +118,14 @@ router.addHandler('LIST', async ({ $, request, enqueueLinks }) => {
     }
   }
   const urls = nationalDaysData.map((d) => d.link);
-  await enqueueLinks({
-    urls,
+  const { origin, host } = new URL(request.url);
+  await addRequests(urls, {
+    baseUrl: origin,
     label: 'DETAIL',
+    strategy: 'same-hostname',
+    // Crawlee v3 also required the port to match when enqueueing links.
+    transformRequestFunction: (detail) =>
+      new URL(detail.url).host === host ? detail : 'skip',
   });
 });
 
