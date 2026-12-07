@@ -34,25 +34,28 @@
     "node": ">= 26.x",
     "npm": ">= 12.x"
   },
-  "packageManager": "npm@12.0.2",
+  "packageManager": "npm@12.2.3",
   "dependencies": {
-    "crawlee": "3.18.2",
+    "crawlee": "4.0.0",
     "dayjs": "1.11.23",
     "varlock": "1.25.0"
   },
   "devDependencies": {
-    "@nubjs/nub": "0.11.3",
-    "@nubjs/types": "0.11.3",
+    "@nubjs/nub": "0.11.4",
+    "@nubjs/types": "0.11.4",
     "@types/node": "26.6.11",
     "cz-git": "1.14.1",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "rimraf": "6.1.4",
     "typedoc": "0.28.20",
     "typedoc-plugin-markdown": "4.14.1",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "@typescript/native": "npm:typescript@7.0.2"
+  },
+  "overrides": {
+    "minimatch": "^11.0.11"
   },
   "config": {
     "commitizen": {
