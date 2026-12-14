@@ -38,7 +38,7 @@
   "dependencies": {
     "crawlee": "4.0.0",
     "dayjs": "1.11.23",
-    "varlock": "1.25.0"
+    "varlock": "1.26.0"
   },
   "devDependencies": {
     "@nubjs/nub": "0.11.4",
