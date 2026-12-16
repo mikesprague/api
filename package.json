@@ -48,7 +48,7 @@
     "oxfmt": "0.82.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typedoc": "0.28.20",
     "typedoc-plugin-markdown": "4.14.1",
     "typescript": "npm:@typescript/typescript6@6.0.2",
