@@ -45,7 +45,7 @@
     "@nubjs/types": "0.11.4",
     "@types/node": "26.6.12",
     "cz-git": "1.14.1",
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "rimraf": "6.1.5",
