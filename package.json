@@ -36,7 +36,7 @@
   },
   "packageManager": "npm@12.2.3",
   "dependencies": {
-    "crawlee": "4.0.0",
+    "crawlee": "4.0.1",
     "dayjs": "1.11.23",
     "varlock": "1.26.0"
   },
