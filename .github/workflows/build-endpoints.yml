@@ -42,7 +42,7 @@ jobs:
           check-latest: true
 
       - name: 🏗️ Setup Nub
-        uses: nubjs/setup-nub@8c7bade1432a9acf9a7ad169aa7288713d046161 # v0.6.2
+        uses: nubjs/setup-nub@7341d10dc01f2243049abf5e69de75a77128604b # v0.6.3
 
       - name: ⚡  Cache node_modules
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
