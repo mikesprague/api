@@ -46,7 +46,7 @@
     "@types/node": "26.6.12",
     "cz-git": "1.14.1",
     "oxfmt": "0.84.0",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "rimraf": "6.1.6",
     "typedoc": "0.28.20",
